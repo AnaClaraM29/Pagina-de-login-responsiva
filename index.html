@@ -1,28 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    <div class="container">
-        <div class="left">
-            <h1>Minha Conta</h1>
-            <form action="">
-                    <input type="email" name="email" placeholder="Digite seu email">
-                    <input type="password" name="password" placeholder="Digite sua senha">
-                    <button type="submit">Acessar</button>
-            </form>
-            <span class="cadastro">Novo por aqui? <a href="cadastro.html">Cadastre-se</a></span>
-        </div>
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://*.supabase.co https://capitalagora.com.br; object-src 'none'; base-uri 'self'; form-action 'self'"><meta name="theme-color" content="#173c33"><meta name="description" content="Aurum — controle financeiro pessoal"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg"><link rel="apple-touch-icon" href="icon.svg"><title>Aurum | Finanças pessoais</title><link rel="stylesheet" href="style.css?v=3.4.6"></head><body>
+<section id="authScreen" class="authscreen"><div class="authcard">
+<div class="brand"><div class="mark">A</div><div><strong>aurum<span>.</span></strong><small>FINANÇAS PESSOAIS</small></div></div>
+<h1 id="authTitle">Seu espaço financeiro.</h1><p id="authInfo">Entrar na sua conta para sincronizar os dados.</p>
+<form id="loginForm" hidden><div class="field"><label for="loginEmail">E-mail</label><input id="loginEmail" type="email" autocomplete="username" required></div><div class="field"><label for="loginPassword">Senha</label><input id="loginPassword" type="password" autocomplete="current-password" required></div><button class="primary" id="loginButton" type="submit">Entrar</button></form>
+<div id="authError" class="autherror" role="alert"></div><button class="secondary" id="demoMode" type="button">Explorar demonstração</button></div></section>
+<div id="syncPanel" hidden><div><h2 id="syncTitle">Sincronizando</h2><p id="syncInfo">Aguarde um momento.</p><div id="syncButtons"></div></div></div>
 
-        <div class="right">
-                <img src="img/info.png" alt="">
-                <h1>Leve sua carreira ao proximo nivel</h1>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Dolore pariatur ab nulla reprehenderit. Voluptatibus tenetur harum distinctio temporibus veniam ratione illo tempore repudiandae, voluptatum, placeat mollitia dolor aperiam sit ex!</p>
-        </div>
-    </div>
-</body>
-</html>
+
+<div class="shell" hidden><aside><div class="brand"><div class="mark">A</div><div><strong>aurum<span>.</span></strong><small>FINANÇAS PESSOAIS</small></div></div><div class="navlabel">PESSOAL</div><nav id="nav"></nav><div class="sidebottom"><div class="privacy"><span>◈</span><div><b>Seu espaço pessoal</b><small id="sideStatus">Conectando</small></div></div><button class="navitem" data-page="settings">⚙ <span>Configurações</span></button><div class="profile"><div class="avatar">A</div><div><strong id="profileName">Minha conta</strong><small id="profileEmail"></small></div></div></div></aside><main><header><div class="crumb"><span>Aurum</span><span>/</span><b id="crumb">Visão geral</b></div><div class="headright"><span class="syncbadge" id="syncBadge">Conectando</span><button class="iconbtn" id="bell" title="Alertas">♧<i id="dot"></i></button><button class="iconbtn" id="hide" title="Ocultar valores">◉</button></div></header><div id="content"></div></main></div>
+<nav id="mobileNav" hidden></nav><dialog id="dialog"><form id="modalForm"><div class="dialogtop"><h2 id="modalTitle"></h2><button type="button" class="iconbtn" id="close">×</button></div><div id="modalFields"></div><div id="formError" role="alert"></div><div class="modalactions"><button type="button" class="secondary" id="cancel">Cancelar</button><button class="primary" type="submit" id="submit">Salvar</button></div></form></dialog><div id="toast" role="status"></div><script src="config.js"></script><script src="cloud.js"></script><script src="app.js?v=3.4.6"></script></body></html>
